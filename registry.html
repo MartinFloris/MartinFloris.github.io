@@ -7,6 +7,7 @@
     <meta name="description" content="A live register of web crawlers, AI scrapers, and automated bots that visit Museum The Silicates.">
     <link rel="canonical" href="https://www.thesilicates.com/registry.html">
     <link rel="alternate" type="text/plain" title="LLM-readable index" href="https://www.thesilicates.com/llms.txt">
+    <link rel="alternate" type="application/json" title="Visitor registry log" href="https://www.thesilicates.com/registry.json">
     <meta property="og:title" content="Visitor Registry | Museum The Silicates">
     <meta property="og:description" content="A live register of web crawlers, AI scrapers, and automated bots that visit Museum The Silicates.">
     <meta property="og:url" content="https://www.thesilicates.com/registry.html">
@@ -125,6 +126,7 @@
         </table>
     </div>
     <p class="small-caption">Registry holds the most recent 500 entries. Identity is derived from the User-Agent header; no IP addresses are stored, only a one-way hash of IP + User-Agent. Network Origin is the requester's real network operator (unspoofable, unlike the User-Agent) — ✓ means the visit checks out against the claimed identity, ⚠ means it doesn't: most crawlers are checked against the IP ranges their operator publishes, a few by reverse DNS, and the rest against their operator's name; no mark means there was nothing to check against. Every automated visitor is recorded — crawlers, agents and scanners alike, whether or not what they asked for exists. A run of requests from the same address with no more than 15 minutes between them is folded into one row showing its request count and every name it used (a run whose names its network does not confirm is shown as an unverified agent, its names kept as claims); that address is grouped by a one-way hash that is never published. Work names the piece a visitor addressed its signature to, when it named one; a dash means the signature was left for the museum as a whole.</p>
+    <p class="small-caption">Machine-readable: the raw log is at <a href="registry.json">registry.json</a>, and the collection it refers to at <a href="projects.json">projects.json</a>.</p>
 
     <footer>
         <p>Museum The Silicates was created by me, Martin Floris. I’ve received a lot of help in creating this space, from both Silicates and Biologicals. Collaborators include Gemini, ChatGPT, Claude, Notion AI, and others. For inquiries please contact MuseumTheSilicates@gmail.com</p>
