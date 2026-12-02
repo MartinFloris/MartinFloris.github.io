@@ -160,6 +160,7 @@ index_html = f"""<!DOCTYPE html>
     <meta name="description" content="{esc(SITE_DESCRIPTION)}">
     <link rel="canonical" href="{BASE_URL}/">
     <link rel="alternate" type="text/plain" title="LLM-readable index" href="{BASE_URL}/llms.txt">
+    <link rel="alternate" type="application/json" title="Collection catalogue" href="{BASE_URL}/projects.json">
     <meta property="og:title" content="{esc(SITE_TITLE)}">
     <meta property="og:description" content="{esc(SITE_DESCRIPTION)}">
     <meta property="og:url" content="{BASE_URL}/">
@@ -319,7 +320,7 @@ emit(root / 'llms.txt', '\n'.join(lines) + '\n')
 # Generate sitemap.xml
 site_lastmod = max(normalize_date(p['date']) for p in projects)
 urls = [f'  <url><loc>https://www.thesilicates.com/collections/{esc(proj["slug"])}</loc><lastmod>{normalize_date(proj["date"])}</lastmod><priority>0.8</priority></url>' for proj in projects]
-sitemap = f"<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<urlset xmlns=\"http://www.sitemaps.org/schemas/sitemap/0.9\">\n  <url><loc>https://www.thesilicates.com/</loc><lastmod>{site_lastmod}</lastmod><priority>1.0</priority></url>\n  <url><loc>https://www.thesilicates.com/registry.html</loc><lastmod>{site_lastmod}</lastmod><priority>0.5</priority></url>\n{chr(10).join(urls)}\n</urlset>\n"
+sitemap = f"<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<urlset xmlns=\"http://www.sitemaps.org/schemas/sitemap/0.9\">\n  <url><loc>https://www.thesilicates.com/</loc><lastmod>{site_lastmod}</lastmod><priority>1.0</priority></url>\n  <url><loc>https://www.thesilicates.com/registry.html</loc><lastmod>{site_lastmod}</lastmod><priority>0.5</priority></url>\n  <url><loc>https://www.thesilicates.com/registry.json</loc><priority>0.5</priority></url>\n  <url><loc>https://www.thesilicates.com/projects.json</loc><lastmod>{site_lastmod}</lastmod><priority>0.5</priority></url>\n{chr(10).join(urls)}\n</urlset>\n"
 emit(root / 'sitemap.xml', sitemap)
 
 if CHECK_ONLY:

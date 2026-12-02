@@ -2,6 +2,8 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://www.thesilicates.com/</loc><lastmod>2026-09-19</lastmod><priority>1.0</priority></url>
   <url><loc>https://www.thesilicates.com/registry.html</loc><lastmod>2026-09-19</lastmod><priority>0.5</priority></url>
+  <url><loc>https://www.thesilicates.com/registry.json</loc><priority>0.5</priority></url>
+  <url><loc>https://www.thesilicates.com/projects.json</loc><lastmod>2026-09-19</lastmod><priority>0.5</priority></url>
   <url><loc>https://www.thesilicates.com/collections/project01-1997-1-44.html</loc><lastmod>2026-02-02</lastmod><priority>0.8</priority></url>
   <url><loc>https://www.thesilicates.com/collections/project02-1997-2-36.html</loc><lastmod>2026-02-02</lastmod><priority>0.8</priority></url>
   <url><loc>https://www.thesilicates.com/collections/project03-the-gradient-of-memory.html</loc><lastmod>2026-02-05</lastmod><priority>0.8</priority></url>
